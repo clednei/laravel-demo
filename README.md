@@ -1,5 +1,7 @@
 # Laravel Demo — API de tarefas
 
+[![Testes](https://github.com/clednei/laravel-demo/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/clednei/laravel-demo/actions/workflows/tests.yml)
+
 Projeto independente de estudo, desenvolvido com apoio de IA. Demonstra CRUD, autenticação por token (Laravel Sanctum), validação de entrada, persistência relacional e isolamento de dados por usuário. Não utiliza dados nem código dos sistemas privados.
 
 ## Executar localmente
